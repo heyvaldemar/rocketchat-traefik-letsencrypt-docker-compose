@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **`mongo:8.0` was rebuilt upstream**; the pin moved from `sha256:479e85ced54f…` to `sha256:9441accde1ef…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
+### Changed
+
+- **Traefik 3.7 moved to 3.8.** Traefik 3.7 left support on 2026-11-23; 3.8.0 is the supported line. The pin moved from `3.7` to `3.8@sha256:00c9734983e7…` (the multi-arch index digest, checked against Docker Hub). Nothing in this template's Traefik configuration is on the 3.8 migration list: the changes are to the Kubernetes Gateway API and Ingress-NGINX providers, wildcard ACME hosts, BasicAuth passwords over 1024 bytes and path-sanitising edge cases. Deployment Verification runs the stack on it.
+
 ## [2.0.1] - 2026-11-24
 
 ### Security
