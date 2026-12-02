@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`mongo:8.0` was rebuilt upstream**; the pin moved from `sha256:479e85ced54f…` to `sha256:9441accde1ef…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [2.0.1] - 2026-11-24
 
