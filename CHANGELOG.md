@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [2.0.2] - 2026-12-05
+
 ### Security
 
 - **`mongo:8.0` was rebuilt upstream**; the pin moved from `sha256:479e85ced54f…` to `sha256:9441accde1ef…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -414,7 +418,8 @@ v1.2.0.
   and Rocket.Chat healthcheck, and requires `/api/info` to answer with the
   running version through Traefik.
 
-[Unreleased]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v2.0.1...HEAD
+[Unreleased]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v2.0.2...HEAD
+[2.0.2]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v2.0.1...v2.0.2
 [2.0.1]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v1.10.1...v2.0.0
 [1.10.1]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v1.10.0...v1.10.1
