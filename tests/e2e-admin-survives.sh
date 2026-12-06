@@ -60,7 +60,7 @@ print("" if v is None else (" ".join(v) if isinstance(v, list) else v))' "$1"
 ready() {
   local _
   for _ in $(seq 1 90); do
-    c "$BASE/api/info" | grep -q '"version"' && return 0
+    c "$BASE/api/info" | grep '"version"' >/dev/null && return 0
     sleep 5
   done
   return 1
