@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Changed
+
+- **`rocketchat/rocket.chat:9.0.1` moved to `rocketchat/rocket.chat:9.1.0`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
 
 ## [2.0.5] - 2026-12-11
 
