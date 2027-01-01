@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [2.0.10] - 2027-01-01
+
 ### Changed
 
 - **`rocketchat/rocket.chat:9.1.2` moved to `rocketchat/rocket.chat:9.1.3`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
@@ -467,7 +471,8 @@ v1.2.0.
   and Rocket.Chat healthcheck, and requires `/api/info` to answer with the
   running version through Traefik.
 
-[Unreleased]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v2.0.9...HEAD
+[Unreleased]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v2.0.10...HEAD
+[2.0.10]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v2.0.9...v2.0.10
 [2.0.9]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v2.0.8...v2.0.9
 [2.0.8]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v2.0.7...v2.0.8
 [2.0.7]: https://github.com/heyvaldemar/rocketchat-traefik-letsencrypt-docker-compose/compare/v2.0.6...v2.0.7
